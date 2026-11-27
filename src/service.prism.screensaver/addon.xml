@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="service.prism.screensaver" name="Prism Screensaver Fix" version="1.0.0" provider-name="Howarddj">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+        <import addon="plugin.video.prism" optional="true"/>
+    </requires>
+    <extension point="xbmc.service" library="service.py"/>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">Lets the screensaver work on Prism's source select screen</summary>
+        <description lang="en_GB">Kodi swaps your chosen screensaver for Dim while a modal dialog is open, and Prism's source select screen is a modal dialog, so the screensaver never seems to start there. This service watches for that screen without changing Prism. When you are idle on it, it either closes the source list and starts your own screensaver, or blanks the screen and keeps the list open.</description>
+        <platform>all</platform>
+        <license>GPL-3.0-or-later</license>
+        <assets>
+            <icon>resources/media/icon.png</icon>
+        </assets>
+        <source>https://github.com/Howarddj/repository.bingieplus</source>
+    </extension>
+</addon>

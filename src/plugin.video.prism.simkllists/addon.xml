@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.video.prism.simkllists" version="1.3.0" name="Prism Simkl Lists" provider-name="Howarddj">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+        <import addon="script.module.requests" version="2.27.0"/>
+        <import addon="plugin.video.prism" version="5.0.0"/>
+        <import addon="context.prism" version="4.0.2"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="kodi.context.item">
+        <menu id="kodi.core.main">
+            <item library="context.py">
+                <label>32216</label>
+                <visible>[[String.IsEqual(ListItem.DBTYPE,movie) | String.IsEqual(ListItem.DBTYPE,tvshow)] + [!String.IsEmpty(ListItem.UniqueID(simkl)) | !String.IsEmpty(ListItem.UniqueID(tmdb)) | !String.IsEmpty(ListItem.UniqueID(imdb)) | !String.IsEmpty(ListItem.Property(simkl_id))]] | [[String.IsEqual(ListItem.DBTYPE,season) | String.IsEqual(ListItem.DBTYPE,episode)] + !String.IsEmpty(ListItem.Property(tvshow.simkl_id))]</visible>
+            </item>
+        </menu>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <reuselanguageinvoker>false</reuselanguageinvoker>
+        <summary lang="en_GB">Browse your Simkl custom lists through Prism and use them as widgets</summary>
+        <description lang="en_GB">Companion for Prism. Uses Prism's Simkl login to show your Simkl custom lists (own, collaborative and followed). Every list, and each list split by Movies / TV / Anime, is a stable plugin path that can be added as a skin widget. Playback and season browsing are handed to Prism. Adds one "Simkl lists..." right-click option to Prism items (and any movie or show with Simkl/TMDB/IMDb ids), including creating new lists. Simkl only allows custom list viewing and editing for PRO/VIP accounts.</description>
+        <platform>all</platform>
+        <license>GPL-3.0-or-later</license>
+        <source>https://github.com/Howarddj/repository.bingieplus</source>
+        <assets>
+            <icon>resources/media/icon.png</icon>
+            <fanart>resources/media/fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>

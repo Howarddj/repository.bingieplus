@@ -1,0 +1,274 @@
+# Kodi Media Center language file
+# Addon Name: Prism Simkl Lists
+# Addon id: plugin.video.prism.simkllists
+msgid ""
+msgstr ""
+"Project-Id-Version: plugin.video.prism.simkllists\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en_GB\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# --- settings ---------------------------------------------------------------
+msgctxt "#32000"
+msgid "Lists"
+msgstr ""
+
+msgctxt "#32001"
+msgid "Include lists I follow"
+msgstr ""
+
+msgctxt "#32002"
+msgid "Include lists I collaborate on"
+msgstr ""
+
+msgctxt "#32003"
+msgid "Sort my lists by"
+msgstr ""
+
+msgctxt "#32004"
+msgid "Last updated"
+msgstr ""
+
+msgctxt "#32005"
+msgid "Name"
+msgstr ""
+
+msgctxt "#32006"
+msgid "Number of items"
+msgstr ""
+
+msgctxt "#32007"
+msgid "Date created"
+msgstr ""
+
+msgctxt "#32008"
+msgid "Popularity"
+msgstr ""
+
+msgctxt "#32009"
+msgid "Show Movies / TV / Anime folders inside mixed lists"
+msgstr ""
+
+msgctxt "#32010"
+msgid "Items"
+msgstr ""
+
+msgctxt "#32011"
+msgid "Items per page"
+msgstr ""
+
+msgctxt "#32012"
+msgid "Default item order"
+msgstr ""
+
+msgctxt "#32013"
+msgid "List order (as on Simkl)"
+msgstr ""
+
+msgctxt "#32014"
+msgid "Title"
+msgstr ""
+
+msgctxt "#32015"
+msgid "Year (newest first)"
+msgstr ""
+
+msgctxt "#32016"
+msgid "Simkl rating"
+msgstr ""
+
+msgctxt "#32017"
+msgid "Release date (newest first)"
+msgstr ""
+
+msgctxt "#32018"
+msgid "Fetch plots (larger responses)"
+msgstr ""
+
+msgctxt "#32019"
+msgid "Widgets"
+msgstr ""
+
+msgctxt "#32020"
+msgid "Items per widget"
+msgstr ""
+
+msgctxt "#32021"
+msgid "Cache"
+msgstr ""
+
+msgctxt "#32022"
+msgid "Re-check Simkl after (minutes)"
+msgstr ""
+
+msgctxt "#32023"
+msgid "Clear cache"
+msgstr ""
+
+msgctxt "#32024"
+msgid "Open Prism settings"
+msgstr ""
+
+msgctxt "#32025"
+msgid "Reverse item order"
+msgstr ""
+
+# --- menus ------------------------------------------------------------------
+msgctxt "#32100"
+msgid "My Simkl lists"
+msgstr ""
+
+msgctxt "#32101"
+msgid "Widget paths"
+msgstr ""
+
+msgctxt "#32102"
+msgid "Settings"
+msgstr ""
+
+msgctxt "#32103"
+msgid "Simkl is not authorised in Prism - authorise now"
+msgstr ""
+
+msgctxt "#32104"
+msgid "Prism handles the Simkl login. This add-on reuses it."
+msgstr ""
+
+msgctxt "#32105"
+msgid "Movies"
+msgstr ""
+
+msgctxt "#32106"
+msgid "TV shows"
+msgstr ""
+
+msgctxt "#32107"
+msgid "Anime"
+msgstr ""
+
+msgctxt "#32108"
+msgid "Next page"
+msgstr ""
+
+msgctxt "#32109"
+msgid "%d items"
+msgstr ""
+
+msgctxt "#32110"
+msgid "All my lists"
+msgstr ""
+
+msgctxt "#32111"
+msgid "Pick any folder here with your skin's widget picker (e.g. Skin Shortcuts > Widgets > Video add-ons > Prism Simkl Lists > Widget paths)."
+msgstr ""
+
+msgctxt "#32112"
+msgid "You have no Simkl custom lists"
+msgstr ""
+
+msgctxt "#32113"
+msgid "Simkl only returns custom list items to PRO/VIP members"
+msgstr ""
+
+msgctxt "#32114"
+msgid "This list is empty"
+msgstr ""
+
+msgctxt "#32115"
+msgid "Refresh list"
+msgstr ""
+
+msgctxt "#32116"
+msgid "Show widget path"
+msgstr ""
+
+msgctxt "#32117"
+msgid "Choose sources (Prism)"
+msgstr ""
+
+msgctxt "#32118"
+msgid "Cache cleared"
+msgstr ""
+
+msgctxt "#32119"
+msgid "Widget path"
+msgstr ""
+
+msgctxt "#32120"
+msgid "Use this path as a custom widget in your skin:"
+msgstr ""
+
+msgctxt "#32121"
+msgid "Open in Prism"
+msgstr ""
+
+msgctxt "#32122"
+msgid "by %s"
+msgstr ""
+
+msgctxt "#32123"
+msgid "Prism needs to be re-authorised with Simkl"
+msgstr ""
+
+# --- list editing -----------------------------------------------------------
+msgctxt "#32200"
+msgid "Simkl lists"
+msgstr ""
+
+msgctxt "#32201"
+msgid "+ New list..."
+msgstr ""
+
+msgctxt "#32202"
+msgid "New Simkl list name"
+msgstr ""
+
+msgctxt "#32203"
+msgid "List type"
+msgstr ""
+
+msgctxt "#32204"
+msgid "Who can see this list?"
+msgstr ""
+
+msgctxt "#32205"
+msgid "Public"
+msgstr ""
+
+msgctxt "#32206"
+msgid "Unlisted"
+msgstr ""
+
+msgctxt "#32207"
+msgid "Private"
+msgstr ""
+
+msgctxt "#32208"
+msgid "wrong media type for this list"
+msgstr ""
+
+msgctxt "#32209"
+msgid "Simkl couldn't match this title"
+msgstr ""
+
+msgctxt "#32210"
+msgid "Editing Simkl custom lists needs a Simkl PRO/VIP account"
+msgstr ""
+
+msgctxt "#32211"
+msgid "Added to %s"
+msgstr ""
+
+msgctxt "#32212"
+msgid "Removed from %s"
+msgstr ""
+
+msgctxt "#32214"
+msgid "No Simkl/TMDB/IMDb id on this item"
+msgstr ""
+
+msgctxt "#32216"
+msgid "Simkl lists..."
+msgstr ""

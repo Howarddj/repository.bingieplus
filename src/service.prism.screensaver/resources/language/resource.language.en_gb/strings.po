@@ -1,0 +1,48 @@
+# Kodi Media Center language file
+# Addon Name: Prism Screensaver Fix
+# Addon id: service.prism.screensaver
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en_GB\n"
+
+msgctxt "#32000"
+msgid "General"
+msgstr ""
+
+msgctxt "#32001"
+msgid "When idle on Prism's source list"
+msgstr ""
+
+msgctxt "#32002"
+msgid "What to do when Kodi's screensaver time is reached while Prism's source select screen is open. Kodi would otherwise show Dim instead of your screensaver there."
+msgstr ""
+
+msgctxt "#32003"
+msgid "Close the list and start my screensaver"
+msgstr ""
+
+msgctxt "#32004"
+msgid "Black screen, keep the list open"
+msgstr ""
+
+msgctxt "#32005"
+msgid "Do nothing"
+msgstr ""
+
+msgctxt "#32006"
+msgid "Show a drifting clock"
+msgstr ""
+
+msgctxt "#32007"
+msgid "Show the time on the black screen. It moves every minute so it doesn't burn in."
+msgstr ""
+
+msgctxt "#32008"
+msgid "Debug logging"
+msgstr ""
+
+msgctxt "#32009"
+msgid "Write detection details to the Kodi log at info level."
+msgstr ""

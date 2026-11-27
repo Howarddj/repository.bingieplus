@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addons>
+<addon id="plugin.video.prism.simkllists" version="1.3.0" name="Prism Simkl Lists" provider-name="Howarddj">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+        <import addon="script.module.requests" version="2.27.0"/>
+        <import addon="plugin.video.prism" version="5.0.0"/>
+        <import addon="context.prism" version="4.0.2"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="kodi.context.item">
+        <menu id="kodi.core.main">
+            <item library="context.py">
+                <label>32216</label>
+                <visible>[[String.IsEqual(ListItem.DBTYPE,movie) | String.IsEqual(ListItem.DBTYPE,tvshow)] + [!String.IsEmpty(ListItem.UniqueID(simkl)) | !String.IsEmpty(ListItem.UniqueID(tmdb)) | !String.IsEmpty(ListItem.UniqueID(imdb)) | !String.IsEmpty(ListItem.Property(simkl_id))]] | [[String.IsEqual(ListItem.DBTYPE,season) | String.IsEqual(ListItem.DBTYPE,episode)] + !String.IsEmpty(ListItem.Property(tvshow.simkl_id))]</visible>
+            </item>
+        </menu>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <reuselanguageinvoker>false</reuselanguageinvoker>
+        <summary lang="en_GB">Browse your Simkl custom lists through Prism and use them as widgets</summary>
+        <description lang="en_GB">Companion for Prism. Uses Prism's Simkl login to show your Simkl custom lists (own, collaborative and followed). Every list, and each list split by Movies / TV / Anime, is a stable plugin path that can be added as a skin widget. Playback and season browsing are handed to Prism. Adds one "Simkl lists..." right-click option to Prism items (and any movie or show with Simkl/TMDB/IMDb ids), including creating new lists. Simkl only allows custom list viewing and editing for PRO/VIP accounts.</description>
+        <platform>all</platform>
+        <license>GPL-3.0-or-later</license>
+        <source>https://github.com/Howarddj/repository.bingieplus</source>
+        <assets>
+            <icon>resources/media/icon.png</icon>
+            <fanart>resources/media/fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
+
+<addon id="plugin.video.tmdb.bingie.helper"
+version="1.0.5"
+name="TMDb Bingie Helper"
+provider-name="jurialmunkey,matke">
+<requires>
+  <import addon="xbmc.python" version="3.0.1"/>
+  <import addon="script.module.requests" version="2.9.1"/>
+  <import addon="script.module.pil" version="1.1.7"/>
+  <import addon="script.module.addon.signals" version="0.0.6" />
+  <import addon="script.module.bingie" version="1.0.1" />
+  <import addon="script.module.infotagger" version="0.0.5" />
+  <import addon="script.module.beautifulsoup4" version="4.9.3" />
+  <import addon="script.module.qrcode" version="6.1.0" />
+</requires>
+<extension point="xbmc.python.pluginsource" library="resources/plugin.py">
+  <provides>video</provides>
+</extension>
+<extension point="xbmc.python.script" library="resources/script.py" />
+<extension point="xbmc.service" library="resources/service.py" />
+<extension point="xbmc.python.module" library="resources/modules"/>
+<extension point="xbmc.addon.metadata">
+  <reuselanguageinvoker>false</reuselanguageinvoker>
+  <summary lang="en_GB">TMDb Bingie Helper</summary>
+  <description lang="en_GB">TMDb Bingie Helper provides details about movies, tvshows and actors from TMDb. Users can access a variety of lists from TMDb TVDb MDbList and Trakt. Trakt or Simkl can be used for watched status, resume points and scrobbling.</description>
+  <disclaimer lang="en_GB">Data provided by TMDb TVDb MDbList OMDb FanartTV and Trakt. Some of the information is provided by TheTVDB.com. Please consider supporting them. https://thetvdb.com/subscribe</disclaimer>
+  <license>GPL-3.0-or-later</license>
+  <website>https://github.com/matke-84/plugin.video.tmdb.bingie.helper</website>
+  <assets>
+    <icon>icon.png</icon>
+    <fanart>fanart.jpg</fanart>
+    <screenshot>resources/screenshot-01.jpg</screenshot>
+    <screenshot>resources/screenshot-02.jpg</screenshot>
+  </assets>
+</extension>
+</addon>
+
+<addon id="repository.bingieplus" name="Bingie Plus Repository" version="1.0.0" provider-name="Howarddj">
+    <extension point="xbmc.addon.repository" name="Bingie Plus Repository">
+        <dir>
+            <info compressed="false">https://raw.githubusercontent.com/Howarddj/repository.bingieplus/main/zips/addons.xml</info>
+            <checksum>https://raw.githubusercontent.com/Howarddj/repository.bingieplus/main/zips/addons.xml.md5</checksum>
+            <datadir zip="true">https://raw.githubusercontent.com/Howarddj/repository.bingieplus/main/zips/</datadir>
+            <hashes>false</hashes>
+        </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">Howarddj's Bingie skin and Prism / Simkl add-ons</summary>
+        <description lang="en_GB">Bingie for Kodi 22 (Skin Shortcuts v3), TMDb Bingie Helper with Simkl support and QR-code logins, Prism Simkl Lists and Prism Screensaver Fix.</description>
+        <platform>all</platform>
+        <license>GPL-3.0-or-later</license>
+        <source>https://github.com/Howarddj/repository.bingieplus</source>
+        <assets>
+            <icon>icon.png</icon>
+        </assets>
+    </extension>
+</addon>
+
+<addon id="service.prism.screensaver" name="Prism Screensaver Fix" version="1.0.0" provider-name="Howarddj">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+        <import addon="plugin.video.prism" optional="true"/>
+    </requires>
+    <extension point="xbmc.service" library="service.py"/>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">Lets the screensaver work on Prism's source select screen</summary>
+        <description lang="en_GB">Kodi swaps your chosen screensaver for Dim while a modal dialog is open, and Prism's source select screen is a modal dialog, so the screensaver never seems to start there. This service watches for that screen without changing Prism. When you are idle on it, it either closes the source list and starts your own screensaver, or blanks the screen and keeps the list open.</description>
+        <platform>all</platform>
+        <license>GPL-3.0-or-later</license>
+        <assets>
+            <icon>resources/media/icon.png</icon>
+        </assets>
+        <source>https://github.com/Howarddj/repository.bingieplus</source>
+    </extension>
+</addon>
+
+<!-- BINGIE -->
+<addon id="skin.bingie" version="3.0.0" name="Bingie" provider-name="b2bk/claude">
+	<requires>
+		<import version="5.17.0" addon="xbmc.gui"/>
+		<import addon="script.bingie.helper" version="1.1.2"/>
+		<import addon="script.bingie.toolbox" version="1.0.0"/>
+		<import addon="script.bingie.widgets" version="1.0.1"/>
+		<import addon="script.skinshortcuts" version="3.0.1"/>
+		<import addon="resource.images.studios.coloured" version="0.0.1" />
+		<import addon="resource.images.studios.white" version="0.0.1" />
+		<import addon="plugin.video.tmdb.bingie.helper" version="1.0.1" />
+		<import addon="plugin.program.autocompletion" version="2.1.3" />
+	</requires>
+	<extension debugging="false" defaultthemename="Textures.xbt" effectslowdown="1" point="xbmc.gui.skin">
+        <res aspect="16:9" default="true" folder="1080i" height="1080" width="1920" />
+    </extension>
+	<extension point="xbmc.addon.metadata">
+		<summary lang="en_GB">Kodi skin with Netflix layout.</summary>
+		<summary lang="zh_CN">Netflix 布局 Kodi 皮肤。</summary>
+		<summary lang="es_ES">Kodi con diseño Netflix.</summary>
+		<summary lang="es_AR">Kodi con diseño Netflix.</summary>
+		<summary lang="es_MX">Kodi con diseño Netflix.</summary>
+		<description lang="en_GB">Bingie – The home of your favorite movies and shows!</description>
+		<description lang="zh_CN">Bingie -你最喜欢的电影和节目的主界面！</description>
+		<description lang="es_ES">Bingie - tu hogar de películas y series favoritas!</description>
+		<description lang="es_AR">Bingie - tu hogar de películas y series favoritas!</description>
+		<description lang="es_MX">Bingie - tu hogar de películas y series favoritas!</description>
+		<platform>all</platform>
+		<license>GPL v2.0</license>
+		<forum></forum>
+		<source></source>
+		<assets>
+			<icon>resources/icon.png</icon>
+			<fanart>resources/fanart.jpg</fanart>			
+		</assets>
+	</extension>
+</addon>
+
+</addons>

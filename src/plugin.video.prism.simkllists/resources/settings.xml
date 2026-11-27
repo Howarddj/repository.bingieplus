@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<settings version="1">
+    <section id="plugin.video.prism.simkllists">
+        <category id="lists" label="32000">
+            <group id="1">
+                <setting id="lists.followed" type="boolean" label="32001">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="lists.collaborators" type="boolean" label="32002">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="lists.sort" type="integer" label="32003">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <options>
+                            <option label="32004">0</option>
+                            <option label="32005">1</option>
+                            <option label="32006">2</option>
+                            <option label="32007">3</option>
+                            <option label="32008">4</option>
+                        </options>
+                    </constraints>
+                    <control type="list" format="string"/>
+                </setting>
+                <setting id="lists.split_folders" type="boolean" label="32009">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="simkl.user_id" type="string">
+                    <level>4</level>
+                    <default/>
+                    <constraints><allowempty>true</allowempty></constraints>
+                    <visible>false</visible>
+                    <control type="edit" format="string"/>
+                </setting>
+            </group>
+        </category>
+        <category id="items" label="32010">
+            <group id="1">
+                <setting id="items.per_page" type="integer" label="32011">
+                    <level>0</level>
+                    <default>40</default>
+                    <constraints>
+                        <minimum>10</minimum>
+                        <step>10</step>
+                        <maximum>200</maximum>
+                    </constraints>
+                    <control type="slider" format="integer"/>
+                </setting>
+                <setting id="items.sort" type="integer" label="32012">
+                    <level>0</level>
+                    <default>0</default>
+                    <constraints>
+                        <options>
+                            <option label="32013">0</option>
+                            <option label="32014">1</option>
+                            <option label="32015">2</option>
+                            <option label="32016">3</option>
+                            <option label="32017">4</option>
+                        </options>
+                    </constraints>
+                    <control type="list" format="string"/>
+                </setting>
+                <setting id="items.reverse" type="boolean" label="32025">
+                    <level>0</level>
+                    <default>false</default>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="items.plots" type="boolean" label="32018">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle"/>
+                </setting>
+            </group>
+        </category>
+        <category id="widgets" label="32019">
+            <group id="1">
+                <setting id="widget.limit" type="integer" label="32020">
+                    <level>0</level>
+                    <default>30</default>
+                    <constraints>
+                        <minimum>5</minimum>
+                        <step>5</step>
+                        <maximum>200</maximum>
+                    </constraints>
+                    <control type="slider" format="integer"/>
+                </setting>
+            </group>
+        </category>
+        <category id="cache" label="32021">
+            <group id="1">
+                <setting id="cache.minutes" type="integer" label="32022">
+                    <level>0</level>
+                    <default>30</default>
+                    <constraints>
+                        <minimum>1</minimum>
+                        <step>1</step>
+                        <maximum>1440</maximum>
+                    </constraints>
+                    <control type="spinner" format="integer"/>
+                </setting>
+                <setting id="cache.clear" type="action" label="32023">
+                    <level>0</level>
+                    <data>RunPlugin(plugin://plugin.video.prism.simkllists/?mode=clear_cache)</data>
+                    <constraints><allowempty>true</allowempty></constraints>
+                    <control type="button" format="action"/>
+                </setting>
+                <setting id="prism.settings" type="action" label="32024">
+                    <level>0</level>
+                    <data>Addon.OpenSettings(plugin.video.prism)</data>
+                    <constraints><allowempty>true</allowempty></constraints>
+                    <control type="button" format="action"/>
+                </setting>
+            </group>
+        </category>
+    </section>
+</settings>

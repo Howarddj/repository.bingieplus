@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="repository.bingieplus" name="Bingie Plus Repository" version="1.0.0" provider-name="Howarddj">
+    <extension point="xbmc.addon.repository" name="Bingie Plus Repository">
+        <dir>
+            <info compressed="false">https://raw.githubusercontent.com/Howarddj/repository.bingieplus/main/zips/addons.xml</info>
+            <checksum>https://raw.githubusercontent.com/Howarddj/repository.bingieplus/main/zips/addons.xml.md5</checksum>
+            <datadir zip="true">https://raw.githubusercontent.com/Howarddj/repository.bingieplus/main/zips/</datadir>
+            <hashes>false</hashes>
+        </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">Howarddj's Bingie skin and Prism / Simkl add-ons</summary>
+        <description lang="en_GB">Bingie for Kodi 22 (Skin Shortcuts v3), TMDb Bingie Helper with Simkl support and QR-code logins, Prism Simkl Lists and Prism Screensaver Fix.</description>
+        <platform>all</platform>
+        <license>GPL-3.0-or-later</license>
+        <source>https://github.com/Howarddj/repository.bingieplus</source>
+        <assets>
+            <icon>icon.png</icon>
+        </assets>
+    </extension>
+</addon>
