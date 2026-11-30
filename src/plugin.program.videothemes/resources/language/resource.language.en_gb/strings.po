@@ -1,0 +1,43 @@
+# Kodi Media Center language file
+# Addon Name: Seren & Prism Theme Installer
+# Addon id: plugin.program.videothemes
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en_GB\n"
+
+msgctxt "#30100"
+msgid "General"
+msgstr ""
+
+msgctxt "#30101"
+msgid "Match the Seren/Prism theme to the Kodi skin"
+msgstr ""
+
+msgctxt "#30102"
+msgid "Use the default theme when no theme matches the Kodi skin"
+msgstr ""
+
+msgctxt "#30103"
+msgid "Cache repository lists for (hours)"
+msgstr ""
+
+msgctxt "#30104"
+msgid "Verify HTTPS certificates"
+msgstr ""
+
+msgctxt "#30111"
+msgid "When you change Kodi skin, Seren and Prism switch to the theme made for it (e.g. Bingie theme with the Bingie skin). Set your own pairings with 'Always use with Kodi skin'."
+msgstr ""
+
+msgctxt "#30112"
+msgid "Otherwise the current theme is kept when the new Kodi skin has no matching theme."
+msgstr ""
+
+msgctxt "#30113"
+msgid "How long a downloaded addons.xml is reused. 0 = always fetch."
+msgstr ""
+
+msgctxt "#30114"
+msgid "Turn off only if your device has an outdated certificate store and downloads fail."
+msgstr ""
