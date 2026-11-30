@@ -115,6 +115,30 @@ msgctxt "#32025"
 msgid "Reverse item order"
 msgstr ""
 
+msgctxt "#32030"
+msgid "Use Prism's artwork (clearlogo, keyart, banner...)"
+msgstr ""
+
+msgctxt "#32031"
+msgid "Reads Prism's display cache (read-only) for titles Prism has shown before."
+msgstr ""
+
+msgctxt "#32032"
+msgid "Show watched indicators from Prism"
+msgstr ""
+
+msgctxt "#32033"
+msgid "Watched ticks, in-progress bars and unwatched episode counts from Prism's Simkl sync (read-only)."
+msgstr ""
+
+msgctxt "#32034"
+msgid "Fetch missing clearlogos from TMDB"
+msgstr ""
+
+msgctxt "#32035"
+msgid "For titles Prism hasn't shown yet. Uses Prism's TMDB key; logos are cached for 30 days."
+msgstr ""
+
 # --- menus ------------------------------------------------------------------
 msgctxt "#32100"
 msgid "My Simkl lists"

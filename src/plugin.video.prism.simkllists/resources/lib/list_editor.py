@@ -238,3 +238,4 @@ def manage(ref: dict) -> None:
     if parts:
         notify(" · ".join(parts))
         _refresh_our_containers()
+

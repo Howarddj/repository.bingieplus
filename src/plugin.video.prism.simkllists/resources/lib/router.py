@@ -18,7 +18,7 @@ import xbmcaddon
 import xbmcgui
 import xbmcplugin
 
-from resources.lib import cache, prism_bridge as prism
+from resources.lib import cache, enrich, prism_bridge as prism
 from resources.lib.simkl import NotAuthorised, PremiumRequired, Simkl, SimklError
 
 ADDON = xbmcaddon.Addon()
@@ -110,7 +110,7 @@ def _set_info(li: xbmcgui.ListItem, info: dict, uniqueids: dict | None = None,
         "plotoutline": tag.setPlotOutline, "year": tag.setYear, "mediatype": tag.setMediaType,
         "genre": tag.setGenres, "studio": tag.setStudios, "country": tag.setCountries,
         "premiered": tag.setPremiered, "duration": tag.setDuration, "status": tag.setTvShowStatus,
-        "imdbnumber": tag.setIMDBNumber, "tagline": tag.setTagLine,
+        "imdbnumber": tag.setIMDBNumber, "tagline": tag.setTagLine, "playcount": tag.setPlaycount,
     }
     for key, value in info.items():
         setter = setters.get(key)
@@ -288,7 +288,7 @@ def _title_key(title) -> str:
     return text
 
 
-def _build_item(item: dict):
+def _build_item(item: dict, extra: dict | None = None):
     kind = _kind(item)
     ids = item.get("ids") or {}
     if not kind or not ids.get("simkl_id"):
@@ -319,6 +319,8 @@ def _build_item(item: dict):
     }
     if not is_movie:
         info["status"] = {"ongoing": "Continuing", "ended": "Ended"}.get(str(item.get("status") or ""), "")
+    # Prism's art, rating properties and watched state (clearlogo, playcount, progress...).
+    enrich.apply(li, extra, is_movie, info)
     uniqueids = {k: str(ids[k]) for k in ("tmdb", "imdb", "tvdb") if ids.get(k)}
     uniqueids["simkl"] = str(ids["simkl_id"])
     ratings = {}
@@ -327,8 +329,8 @@ def _build_item(item: dict):
             ratings[name] = (float(block["rating"]), int(block.get("votes") or 0))
     _set_info(li, info, uniqueids, ratings)
 
-    for key, value in (("TotalSeasons", item.get("total_seasons")),
-                       ("TotalEpisodes", item.get("total_episodes")),
+    for key, value in (("TotalSeasons", item.get("total_seasons") if not li.getProperty("TotalSeasons") else None),
+                       ("TotalEpisodes", item.get("total_episodes") if not li.getProperty("TotalEpisodes") else None),
                        ("simkl_id", ids["simkl_id"]), ("tmdb_id", ids.get("tmdb")),
                        ("imdb_id", ids.get("imdb")), ("media_kind", kind)):
         if value:
@@ -394,9 +396,15 @@ def list_view() -> None:
     if not items:
         notify(t(32114))
 
+    try:
+        extras = enrich.lookup(page_items, _kind)
+    except Exception as exc:  # enrichment must never break a widget
+        xbmc.log(f"[{ADDON_ID}] enrichment failed: {exc!r}", xbmc.LOGWARNING)
+        extras = {}
+
     kinds_seen = set()
     for item in page_items:
-        built = _build_item(item)
+        built = _build_item(item, extras.get(int((item.get("ids") or {}).get("simkl_id") or 0)))
         if not built:
             continue
         path, li, is_folder, cm = built

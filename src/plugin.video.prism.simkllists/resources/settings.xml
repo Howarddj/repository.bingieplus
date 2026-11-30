@@ -81,6 +81,21 @@
         </category>
         <category id="widgets" label="32019">
             <group id="1">
+                <setting id="enrich.prism_art" type="boolean" label="32030" help="32031">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="enrich.watched" type="boolean" label="32032" help="32033">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle"/>
+                </setting>
+                <setting id="enrich.tmdb_logos" type="boolean" label="32034" help="32035">
+                    <level>0</level>
+                    <default>true</default>
+                    <control type="toggle"/>
+                </setting>
                 <setting id="widget.limit" type="integer" label="32020">
                     <level>0</level>
                     <default>30</default>

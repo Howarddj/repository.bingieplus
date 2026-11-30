@@ -76,22 +76,27 @@ def username() -> str:
     return setting(S_USERNAME)
 
 
+def info_row(api_name: str):
+    """Row (api_name, api_key, client_id, client_secret, description) from context.prism/info.db."""
+    try:
+        path = os.path.join(xbmcaddon.Addon(CONTEXT_ID).getAddonInfo("path"), "info.db")
+    except RuntimeError:
+        return None
+    if not os.path.isfile(path):
+        return None
+    try:
+        with sqlite3.connect(f"file:{path}?mode=ro", uri=True, timeout=10) as conn:
+            return conn.execute("SELECT * FROM info WHERE api_name=?", (api_name,)).fetchone()
+    except sqlite3.Error:
+        return None
+
+
 def client_id() -> str:
     """Same lookup order as Prism's keys.get_client_id("Simkl")."""
     override = setting(S_CLIENT_ID)
     if override:
         return override
-    try:
-        path = os.path.join(xbmcaddon.Addon(CONTEXT_ID).getAddonInfo("path"), "info.db")
-    except RuntimeError:
-        return ""
-    if not os.path.isfile(path):
-        return ""
-    try:
-        with sqlite3.connect(f"file:{path}?mode=ro", uri=True, timeout=10) as conn:
-            row = conn.execute("SELECT * FROM info WHERE api_name=?", ("Simkl",)).fetchone()
-    except sqlite3.Error:
-        return ""
+    row = info_row("Simkl")
     return (row[2] or "").strip() if row and len(row) > 2 and row[2] else ""
 
 
