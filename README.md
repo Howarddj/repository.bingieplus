@@ -69,6 +69,7 @@ Bump `version` in the theme repo's `resources/skins/meta.json`, then build its a
 ```
 python3 make_theme_addon.py /path/to/prism.theme.bingie --target plugin.video.prism --id prism.theme.bingie \
   --name "Bingie theme for Prism" --kodi-skin skin.bingie --provider Howarddj --min-target-version 1.0.0 \
+  --summary "Bingie look for Prism's windows - switches on automatically with the Bingie skin" \
   --icon zips/skin.bingie/resources/icon.png --fanart zips/skin.bingie/resources/fanart.jpg --out zips
 python3 build_repo.py
 ```
