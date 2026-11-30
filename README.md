@@ -27,8 +27,8 @@ Add `https://howarddj.github.io/repository.bingieplus/` as a source in Kodi's Fi
 
 These aren't Kodi add-ons, so Kodi's repository browser won't list them. Install them inside each add-on: **Tools > Theme Manager > Install Theme > Browse**, then pick the zip. Once installed they update themselves from their own repos.
 
-- [`themes/prism.theme.bingie-1.3.1.zip`](themes/prism.theme.bingie-1.3.1.zip) ([source](https://github.com/Howarddj/prism.theme.bingie))
-- [`themes/seren.theme.bingie-1.3.1.zip`](themes/seren.theme.bingie-1.3.1.zip) ([source](https://github.com/Howarddj/seren.theme.bingie))
+- [`themes/prism.theme.bingie-1.4.0.zip`](themes/prism.theme.bingie-1.4.0.zip) ([source](https://github.com/Howarddj/prism.theme.bingie))
+- [`themes/seren.theme.bingie-1.4.0.zip`](themes/seren.theme.bingie-1.4.0.zip) ([source](https://github.com/Howarddj/seren.theme.bingie))
 
 ## Dependencies from other repositories
 
