@@ -146,7 +146,7 @@ provider-name="jurialmunkey,matke">
     </extension>
 </addon>
 
-<addon id="service.prism.screensaver" name="Prism Screensaver Fix" version="1.1.0" provider-name="Howarddj">
+<addon id="service.prism.screensaver" name="Prism Screensaver Fix" version="1.1.1" provider-name="Howarddj">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
         <import addon="plugin.video.prism" optional="true"/>
@@ -160,8 +160,9 @@ provider-name="jurialmunkey,matke">
         <assets>
             <icon>resources/media/icon.png</icon>
         </assets>
-        <news>1.1.0: The screensaver now shows over the source list and the list stays open. Removed the option that closed the list.</news>
-        <source>https://github.com/Howarddj/repository.bingieplus</source>
+        <news>1.1.1: Source link now points at github.com/Howarddj/service.prism.screensaver.
+1.1.0: The screensaver now shows over the source list and the list stays open. Removed the option that closed the list.</news>
+        <source>https://github.com/Howarddj/service.prism.screensaver</source>
     </extension>
 </addon>
 
