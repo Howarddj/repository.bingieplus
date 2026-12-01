@@ -16,11 +16,11 @@ msgid "When idle on Prism's source list"
 msgstr ""
 
 msgctxt "#32002"
-msgid "What to do when Kodi's screensaver time is reached while Prism's source select screen is open. Kodi would otherwise show Dim instead of your screensaver there."
+msgid "What to do when Kodi's screensaver time is reached while Prism's source select screen is open. The list always stays open."
 msgstr ""
 
 msgctxt "#32003"
-msgid "Close the list and start my screensaver"
+msgid "Show my screensaver over the list"
 msgstr ""
 
 msgctxt "#32004"

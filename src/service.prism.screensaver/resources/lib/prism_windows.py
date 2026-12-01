@@ -1,10 +1,16 @@
-"""Read-only detection of Prism's windows. Nothing here touches Prism's code or settings.
+"""Read-only detection of Prism's windows, plus the two visual tweaks used to let the
+screensaver show through. Nothing here touches Prism's code or settings.
 
 Prism's dialogs are Python WindowXMLDialogs, so Kodi gives them IDs in the add-on
 window range. Every Prism window sets a ``skin.dir`` property pointing inside
 plugin.video.prism (or its userdata theme folder). Only the source select window
 sets ``instant_close``, which makes it easy to tell apart from the persistent
 background and the resolver window.
+
+Prism's source_select.xml hides every one of its controls while ``instant_close`` is
+"true" (it uses that to vanish before playback starts). Setting it from outside makes
+the list invisible without closing it, and setting it back to "false" restores it
+with the same position and focus.
 """
 import xbmc
 import xbmcgui
@@ -24,6 +30,14 @@ def is_prism_window(window_id):
 
 def is_source_select(window_id):
     return is_prism_window(window_id) and _prop(window_id, "instant_close") != ""
+
+
+def is_resolving(window_id):
+    return _prop(window_id, "resolving") == "true"
+
+
+def is_hidden(window_id):
+    return _prop(window_id, "instant_close") == "true"
 
 
 class SourceSelectTracker:
@@ -64,12 +78,25 @@ def is_topmost(window_id):
 
 def is_idle_on_list(window_id):
     """True when the list itself is showing, not mid-resolve or closing."""
-    return (
-        is_topmost(window_id)
-        and _prop(window_id, "resolving") != "true"
-        and _prop(window_id, "instant_close") != "true"
-    )
+    return is_topmost(window_id) and not is_resolving(window_id) and not is_hidden(window_id)
 
 
-def any_prism_window_open():
-    return any(is_prism_window(w) for w in range(ADDON_WINDOW_START, ADDON_WINDOW_END))
+def hide_source_select(window_id):
+    xbmc.executebuiltin(f"SetProperty(instant_close,true,{window_id})")
+
+
+def show_source_select(window_id):
+    xbmc.executebuiltin(f"SetProperty(instant_close,false,{window_id})")
+
+
+def other_prism_windows(exclude_id):
+    """Prism windows other than the source list, such as the persistent background."""
+    return [
+        w
+        for w in range(ADDON_WINDOW_START, ADDON_WINDOW_END)
+        if w != exclude_id and is_prism_window(w)
+    ]
+
+
+def close_window(window_id):
+    xbmc.executebuiltin(f"Dialog.Close({window_id},true)")

@@ -146,20 +146,21 @@ provider-name="jurialmunkey,matke">
     </extension>
 </addon>
 
-<addon id="service.prism.screensaver" name="Prism Screensaver Fix" version="1.0.0" provider-name="Howarddj">
+<addon id="service.prism.screensaver" name="Prism Screensaver Fix" version="1.1.0" provider-name="Howarddj">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
         <import addon="plugin.video.prism" optional="true"/>
     </requires>
     <extension point="xbmc.service" library="service.py"/>
     <extension point="xbmc.addon.metadata">
-        <summary lang="en_GB">Lets the screensaver work on Prism's source select screen</summary>
-        <description lang="en_GB">Kodi swaps your chosen screensaver for Dim while a modal dialog is open, and Prism's source select screen is a modal dialog, so the screensaver never seems to start there. This service watches for that screen without changing Prism. When you are idle on it, it either closes the source list and starts your own screensaver, or blanks the screen and keeps the list open.</description>
+        <summary lang="en_GB">Shows your screensaver over Prism's source list without closing it</summary>
+        <description lang="en_GB">Kodi draws dialogs above normal windows, so a screensaver that starts while Prism's source select screen is open ends up hidden behind it. This service makes Prism's dialogs invisible while the screensaver runs and brings the list back, still open and on the same source, when you wake it. Prism itself is not changed.</description>
         <platform>all</platform>
         <license>GPL-3.0-or-later</license>
         <assets>
             <icon>resources/media/icon.png</icon>
         </assets>
+        <news>1.1.0: The screensaver now shows over the source list and the list stays open. Removed the option that closed the list.</news>
         <source>https://github.com/Howarddj/repository.bingieplus</source>
     </extension>
 </addon>
