@@ -23,8 +23,8 @@ Add `https://howarddj.github.io/repository.bingieplus/` as a source in Kodi's Fi
 | `plugin.video.prism.simkllists` | 1.4.0 | Companion for Prism: browse your Simkl custom lists, use them as widgets, and one "Simkl lists..." right-click entry to add or remove titles and create lists. Widget items carry Prism's clearlogos, ratings and watched indicators (read-only from Prism's data, with TMDB logos as a fallback). Prism itself isn't changed. Needs Simkl PRO/VIP. |
 | `service.prism.screensaver` | 1.1.1 | Prism Screensaver Fix: Kodi draws dialogs above the screensaver, so it stays hidden behind Prism's source list. This service hides the list while your screensaver runs and brings it back, still open, when you wake it (or blanks the screen instead). Prism itself isn't changed ([source](https://github.com/Howarddj/service.prism.screensaver)). |
 | `plugin.program.videothemes` | 1.0.0 | Seren & Prism Theme Installer: installs Seren / Prism themes from Kodi repositories, keeps them updated, and switches the theme to match the Kodi skin you're using. |
-| `prism.theme.bingie` | 1.4.0 | Bingie theme for Prism, as a repository add-on ([source](https://github.com/Howarddj/prism.theme.bingie)). |
-| `seren.theme.bingie` | 1.4.0 | Bingie theme for Seren, as a repository add-on ([source](https://github.com/Howarddj/seren.theme.bingie)). |
+| `prism.theme.bingie` | 1.5.0 | Bingie theme for Prism, as a repository add-on ([source](https://github.com/Howarddj/prism.theme.bingie)). |
+| `seren.theme.bingie` | 1.5.0 | Bingie theme for Seren, as a repository add-on ([source](https://github.com/Howarddj/seren.theme.bingie)). |
 
 ### Themes for Prism and Seren
 
@@ -35,7 +35,7 @@ The Bingie themes are packaged as Kodi add-ons, so they install and update from 
 - With the Bingie skin active, Prism and Seren switch to the Bingie theme by themselves; change Kodi skin and they go back to their default theme (both can be turned off in the installer's settings).
 
 The plain Theme Manager zips are still here for installing by hand (**Tools > Theme Manager > Install Theme > Browse**):
-[`themes/prism.theme.bingie-1.4.0.zip`](themes/prism.theme.bingie-1.4.0.zip), [`themes/seren.theme.bingie-1.4.0.zip`](themes/seren.theme.bingie-1.4.0.zip). Installed that way they update from their own GitHub repos instead of from this repository.
+[`themes/prism.theme.bingie-1.5.0.zip`](themes/prism.theme.bingie-1.5.0.zip), [`themes/seren.theme.bingie-1.5.0.zip`](themes/seren.theme.bingie-1.5.0.zip). Installed that way they update from their own GitHub repos instead of from this repository.
 
 ## Dependencies from other repositories
 

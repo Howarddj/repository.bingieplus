@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="seren.theme.bingie" name="Bingie theme for Seren" version="1.4.0" provider-name="Howarddj">
+<addon id="seren.theme.bingie" name="Bingie theme for Seren" version="1.5.0" provider-name="Howarddj">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
         <import addon="plugin.program.videothemes" version="1.0.0"/>
