@@ -18,7 +18,7 @@ Add `https://howarddj.github.io/repository.bingieplus/` as a source in Kodi's Fi
 
 | Add-on | Version | What it is |
 |---|---|---|
-| `skin.bingie` | 3.0.12 | Bingie ported to Skin Shortcuts v3, with the hub icon set, notification restyle, the extra fonts Prism and Seren dialogs need on 4K, and the "Use Simkl" option. Built from the `Piers` branch of [Howarddj/skin.bingie](https://github.com/Howarddj/skin.bingie). |
+| `skin.bingie` | 3.0.13 | Bingie ported to Skin Shortcuts v3, with the hub icon set, notification restyle, the extra fonts Prism and Seren dialogs need on 4K, and the "Use Simkl" option. Built from the `Piers` branch of [Howarddj/skin.bingie](https://github.com/Howarddj/skin.bingie). |
 | `plugin.video.tmdb.bingie.helper` | 1.0.5 | TMDb Bingie Helper with Simkl as an alternative to Trakt (login, scrobbling, watched status, resume points, sync menu), QR codes on the Simkl and Trakt logins, and a faster hand-off to Prism / Seren when you pick a title. |
 | `plugin.video.prism.simkllists` | 1.4.0 | Companion for Prism: browse your Simkl custom lists, use them as widgets, and one "Simkl lists..." right-click entry to add or remove titles and create lists. Widget items carry Prism's clearlogos, ratings and watched indicators (read-only from Prism's data, with TMDB logos as a fallback). Prism itself isn't changed. Needs Simkl PRO/VIP. |
 | `service.prism.screensaver` | 1.1.1 | Prism Screensaver Fix: Kodi draws dialogs above the screensaver, so it stays hidden behind Prism's source list. This service hides the list while your screensaver runs and brings it back, still open, when you wake it (or blanks the screen instead). Prism itself isn't changed ([source](https://github.com/Howarddj/service.prism.screensaver)). |
